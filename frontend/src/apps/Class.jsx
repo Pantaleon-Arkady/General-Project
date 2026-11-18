@@ -53,6 +53,20 @@ function Class() {
                 <div>
                     Book: {book ? book : "No book yet"}
                 </div>
+
+                <div>
+                    <div
+                        className="box_div"
+                    >
+                        Box
+                    </div>
+
+                    <div
+                        className="hover_link"
+                    >
+                        Hover
+                    </div>
+                </div>
             </div>
         </>
     )

@@ -43,7 +43,7 @@
     height: 100vh;
 }
 
-.home_main_div > div {
+.home_main_div>div {
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -169,6 +169,48 @@
 
 .component_none {
     display: none;
+}
+
+/* DESIGNS */
+
+.box_div {
+    margin: 100px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    background: red;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    -webkit-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    transition: background-color 1s ease-out;
+}
+
+.box_div:hover {
+    cursor: pointer;
+    background: green;
+}
+
+.hover_link {
+    font-size: 2em;
+    font-weight: 800;
+    color: royalblue;
+    background: linear-gradient(to right, midnightblue, midnightblue 50%, royalblue 50%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 100%;
+    background-position: 100%;
+    transition: background-position 1500ms ease;
+}
+
+.hover_link:hover {
+  background-position: 0 100%;
 }
 
 @media (min-width: 801px) {
